@@ -1,0 +1,15 @@
+2026-12-11T00:18:12Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2023    2022    2023 SN   21.9 21180 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:13Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2023    2022    2023 SN    9.8 21180 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:15Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2023    2022    2023 SN    7.0 46784 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:16Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2023    2022    2023 SN    5.1 46784 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:17Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2023    2022    2023 SN    4.1 46784 hrtimer_nanosleep        /srv/agent-app/agent-leak-app

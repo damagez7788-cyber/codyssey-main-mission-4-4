@@ -1,0 +1,40 @@
+>>> Starting Agent Boot Sequence...
+[1/6] Checking User Account               [OK]
+   ... Running as service user 'agent-admin' (uid=1004)
+[2/6] Verifying Environment Variables     [OK]
+   ... All required Envs correct
+[3/6] Checking Required Files             [OK]
+   ... Verified 'secret.key' with correct key string.
+[4/6] Checking Port Availability          [OK]
+   ... Port 15034 is available.
+[5/6] Verifying Log Permission            [OK]
+   ... Log directory is writable: /var/log/agent-app
+[6/6] Verifying Mission Environment       [OK]
+   ... MEMORY_LIMIT=512MB, CPU_MAX_OCCUPY=100%, MULTI_THREAD_ENABLE=True
+------------------------------------------------------------
+All Boot Checks Passed!
+Agent READY
+2026-12-11 00:20:25,622 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-11 00:20:25,623 [INFO] Agent listening at port 15034
+
+==================================================
+ [ Agent Initiate ] Resource Check 
+==================================================
+ [ MEMORY ] Limit: 512MB 		[ OK ]
+ [ CPU    ] Limit: 100%  		[ WARNING: Recommend Under 50% ]
+ [ THREAD ] Concurrency: True 		[ WARNING ]
+--------------------------------------------------
+ >>> SYSTEM WARNING: POTENTIAL DEADLOCK IN CONCURRENT MODE.
+==================================================
+
+2026-12-11 00:20:27,623 [INFO] [CpuWorker] Started. Maximum CPU Limit: 100%
+2026-12-11 00:20:27,624 [INFO] [CpuWorker] Current Load: 5.00%
+2026-12-11 00:20:30,724 [INFO] [CpuWorker] Current Load: 13.55%
+2026-12-11 00:20:33,826 [INFO] [CpuWorker] Current Load: 21.52%
+2026-12-11 00:20:36,927 [INFO] [CpuWorker] Current Load: 24.58%
+2026-12-11 00:20:40,028 [INFO] [CpuWorker] Current Load: 30.25%
+2026-12-11 00:20:43,129 [INFO] [CpuWorker] Current Load: 36.31%
+2026-12-11 00:20:46,230 [INFO] [CpuWorker] Current Load: 45.46%
+2026-12-11 00:20:49,331 [INFO] [CpuWorker] Current Load: 49.74%
+2026-12-11 00:20:52,432 [INFO] [CpuWorker] Current Load: 54.16%
+2026-12-11 00:20:52,533 [CRITICAL] [CpuWorker] CPU Threshold Violated! (54.160000000000004%).

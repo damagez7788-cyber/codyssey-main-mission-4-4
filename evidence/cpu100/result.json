@@ -1,0 +1,12 @@
+{
+  "name": "cpu100",
+  "MEMORY_LIMIT": 512,
+  "CPU_MAX_OCCUPY": 100,
+  "MULTI_THREAD_ENABLE": "false",
+  "parent_pid": 2156,
+  "observed_pid": 2157,
+  "elapsed_seconds": 24.15,
+  "natural_exit": -15,
+  "observation_limit": 50,
+  "ended_by_observer": false
+}

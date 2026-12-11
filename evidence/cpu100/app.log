@@ -1,0 +1,39 @@
+>>> Starting Agent Boot Sequence...
+[1/6] Checking User Account               [OK]
+   ... Running as service user 'agent-admin' (uid=1004)
+[2/6] Verifying Environment Variables     [OK]
+   ... All required Envs correct
+[3/6] Checking Required Files             [OK]
+   ... Verified 'secret.key' with correct key string.
+[4/6] Checking Port Availability          [OK]
+   ... Port 15034 is available.
+[5/6] Verifying Log Permission            [OK]
+   ... Log directory is writable: /var/log/agent-app
+[6/6] Verifying Mission Environment       [OK]
+   ... MEMORY_LIMIT=512MB, CPU_MAX_OCCUPY=100%, MULTI_THREAD_ENABLE=False
+------------------------------------------------------------
+All Boot Checks Passed!
+Agent READY
+2026-12-11 00:19:59,321 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-11 00:19:59,322 [INFO] Agent listening at port 15034
+
+==================================================
+ [ Agent Initiate ] Resource Check 
+==================================================
+ [ MEMORY ] Limit: 512MB 		[ OK ]
+ [ CPU    ] Limit: 100%  		[ WARNING: Recommend Under 50% ]
+ [ THREAD ] Concurrency: False 		[ OK ]
+--------------------------------------------------
+ >>> SYSTEM STATUS: STABLE. STARTING WORKLOAD MONITORING...
+==================================================
+
+2026-12-11 00:20:01,322 [INFO] [CpuWorker] Started. Maximum CPU Limit: 100%
+2026-12-11 00:20:01,322 [INFO] [CpuWorker] Current Load: 5.00%
+2026-12-11 00:20:04,423 [INFO] [CpuWorker] Current Load: 13.29%
+2026-12-11 00:20:07,524 [INFO] [CpuWorker] Current Load: 22.11%
+2026-12-11 00:20:10,626 [INFO] [CpuWorker] Current Load: 28.53%
+2026-12-11 00:20:13,727 [INFO] [CpuWorker] Current Load: 38.51%
+2026-12-11 00:20:16,828 [INFO] [CpuWorker] Current Load: 43.93%
+2026-12-11 00:20:19,929 [INFO] [CpuWorker] Current Load: 44.20%
+2026-12-11 00:20:23,030 [INFO] [CpuWorker] Current Load: 53.45%
+2026-12-11 00:20:23,131 [CRITICAL] [CpuWorker] CPU Threshold Violated! (53.45000000000001%).

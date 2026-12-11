@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.venv/
+*.sqlite3
+*.db
+data/
+provided/
+node_modules/
+evidence/*-attempt.txt

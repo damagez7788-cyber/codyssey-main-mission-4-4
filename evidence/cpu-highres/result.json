@@ -1,0 +1,12 @@
+{
+  "name": "cpu-highres",
+  "MEMORY_LIMIT": 512,
+  "CPU_MAX_OCCUPY": 100,
+  "MULTI_THREAD_ENABLE": "false",
+  "parent_pid": 2340,
+  "observed_pid": 2341,
+  "elapsed_seconds": 37.22,
+  "natural_exit": -15,
+  "observation_limit": 40,
+  "ended_by_observer": false
+}

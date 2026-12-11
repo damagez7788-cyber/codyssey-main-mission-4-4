@@ -1,0 +1,6 @@
+time,pid,rss_kb,threads,ticks,cpu_percent_one_core,wait_channels
+1796948293.066051,2023,21180,1,18,0.0,2023:hrtimer_nanosleep
+1796948294.06697,2023,21180,1,18,0.0,2023:hrtimer_nanosleep
+1796948295.0678957,2023,46784,1,20,2.0,2023:hrtimer_nanosleep
+1796948296.0686922,2023,46784,1,20,0.0,2023:hrtimer_nanosleep
+1796948297.069588,2023,46784,1,20,0.0,2023:hrtimer_nanosleep

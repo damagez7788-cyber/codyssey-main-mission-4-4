@@ -1,0 +1,256 @@
+2026-12-11T00:21:40Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SN   16.2 21232 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:21:41Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SN    7.1 21232 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:21:42Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SN    4.6 21232 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:21:43Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SN    3.4 21232 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:21:44Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SN    2.6 21232 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:21:45Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SN    2.2 21232 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:21:46Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SN    1.9 21232 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:21:47Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   1.6 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:21:48Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   1.4 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:21:49Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   1.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:21:50Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   1.1 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:21:51Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   1.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:21:52Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   1.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:21:53Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.9 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:21:54Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.8 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:21:55Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.8 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:21:56Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.7 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:21:57Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.7 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:21:58Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.6 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:21:59Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.6 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:00Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.6 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:01Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.5 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:02Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.5 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:03Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.5 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:04Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.5 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:05Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.5 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:06Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.4 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:07Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.4 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:08Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.4 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:09Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.4 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:10Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.4 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:11Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.4 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:12Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:13Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:14Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:15Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:16Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:17Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:18Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:19Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:20Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:21Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:22Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.3 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:23Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:24Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:25Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:26Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:27Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:28Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:29Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:30Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:31Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:32Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+2026-12-11T00:22:33Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2263    2262    2263 SNl   0.2 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2272 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app
+   2263    2262    2273 SNl   0.0 21280 futex_do_wait            /srv/agent-app/agent-leak-app

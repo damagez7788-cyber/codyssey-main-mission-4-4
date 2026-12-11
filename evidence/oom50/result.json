@@ -1,0 +1,12 @@
+{
+  "name": "oom50",
+  "MEMORY_LIMIT": 50,
+  "CPU_MAX_OCCUPY": 100,
+  "MULTI_THREAD_ENABLE": "false",
+  "parent_pid": 2022,
+  "observed_pid": 2023,
+  "elapsed_seconds": 6.04,
+  "natural_exit": -9,
+  "observation_limit": 50,
+  "ended_by_observer": false
+}

@@ -1,0 +1,12 @@
+{
+  "name": "deadlock",
+  "MEMORY_LIMIT": 512,
+  "CPU_MAX_OCCUPY": 100,
+  "MULTI_THREAD_ENABLE": "true",
+  "parent_pid": 2210,
+  "observed_pid": 2211,
+  "elapsed_seconds": 28.17,
+  "natural_exit": -15,
+  "observation_limit": 35,
+  "ended_by_observer": false
+}

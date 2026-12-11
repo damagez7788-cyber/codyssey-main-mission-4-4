@@ -1,0 +1,33 @@
+2026-12-11T00:18:52Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN   20.9 21236 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:53Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN    9.3 21236 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:54Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN    6.3 46840 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:55Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN    4.6 46840 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:56Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN    3.7 46840 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:57Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN    3.5 72444 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:58Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN    3.0 72444 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:18:59Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN    2.6 72444 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:19:00Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN    2.8 98048 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:19:01Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN    2.5 98048 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
+2026-12-11T00:19:02Z
+    PID    PPID     TID STAT %CPU   RSS WCHAN                    COMMAND
+   2045    2044    2045 SN    2.2 98048 hrtimer_nanosleep        /srv/agent-app/agent-leak-app
