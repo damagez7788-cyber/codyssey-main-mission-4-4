@@ -11,6 +11,34 @@
 
 `observe.py`는 현재 사용자 소유 공식 앱 PID의 RSS(KiB)·CPU(1코어=100%)·스레드 대기 함수를 CSV로 읽습니다. `/proc` 운영 지표만 읽으며 키·프로세스 메모리 내용·내부 코드를 읽지 않습니다. 부모는 실행 포장 프로세스일 수 있어 실제 작업 자식 PID를 선택했습니다. `monitor.sh`는 이 프로세스별 수집기를 실행하며, 4-3의 시스템 전체 관제와 단위를 구분합니다. run_trial.py는 앱과 수집기의 시작·설정·관찰 제한·소유 프로세스 정리를 담당합니다.
 
+## 과제 목표와 확인 위치
+
+아래는 과제에서 연습하는 내용을 구현과 실행 기록에 연결한 설명입니다. 각 항목 끝에서 평가자에게 보여줄 자료를 바로 열 수 있습니다.
+
+### 1. 메모리 문제를 수치와 종료 기록으로 구분하기
+
+프로세스 RSS는 운영체제가 보는 실제 메모리 사용량이고, 앱의 Heap 값은 앱 내부 지표입니다. 앱의 보호 종료 메시지와 커널 기록을 함께 보고 어떤 종료였는지 판단했습니다.
+
+**평가자에게 보여줄 곳**
+
+메모리 한도를 바꾼 두 실험의 수치와 종료 시간을 비교합니다. [메모리 보고서](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/OOM.md?plain=1#L9-L14)
+
+### 2. CPU 문제를 같은 기준으로 비교하기
+
+앱이 설정한 작업 상한과 운영체제가 찍은 순간 CPU 사용률은 단위와 측정 기준이 다릅니다. 같은 앱에서 설정을 바꾼 전후의 동작과 수치를 비교했습니다.
+
+**평가자에게 보여줄 곳**
+
+CPU 설정 전후 결과와 관찰 시간 동안 실행이 유지됐는지 보여줍니다. [CPU 보고서](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/CPU.md?plain=1#L9-L17)
+
+### 3. 교착을 자원 보유와 대기의 연결로 설명하기
+
+교착은 서로 필요한 자원을 상대가 쥔 채 계속 기다리는 상황입니다. 스레드가 대기 중이라는 신호 하나에 의존하지 않고 로그의 자원 보유·대기 흐름과 설정 변경 후의 결과를 함께 확인했습니다.
+
+**평가자에게 보여줄 곳**
+
+교착 보고서에서 두 흐름을 비교하고 프로세스 관찰 코드의 위치를 보여줍니다. [교착 보고서](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/Deadlock.md?plain=1#L23-L30) · [프로세스 관찰 코드](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/observe.py)
+
 ## 재현 방법과 명령어 해석
 
 전용 컨테이너의 `/etc/codyssey-lab-id`가 맞고 agent-admin 계정이며, 앞 미션의 /srv/agent-app·키 파일·로그 권한이 준비되어야 합니다. 공식 바이너리를 /srv/agent-app/agent-leak-app에 설치하고 observe.py를 /opt/codyssey/observe.py, monitor.sh를 /srv/agent-app/diagnosis/monitor.sh로 설치합니다. 포트 15034를 쓰는 이전 앱은 소유한 정확한 PID를 확인해 먼저 종료합니다. 실제 업무 서버에는 이 실습을 실행하지 않습니다.
