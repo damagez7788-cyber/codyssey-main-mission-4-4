@@ -13,31 +13,65 @@
 
 ## 과제 목표와 확인 위치
 
-아래는 과제에서 연습하는 내용을 구현과 실행 기록에 연결한 설명입니다. 각 항목 끝에서 평가자에게 보여줄 자료를 바로 열 수 있습니다.
+프로그램이 멈췄을 때 메모리가 늘어난 경우, CPU를 많이 쓴 경우, 서로 기다린 경우를 구분했습니다. 각 실험에서 무엇을 바꿨고 무엇을 실제로 측정했는지 함께 읽습니다.
 
-### 1. 메모리 문제를 수치와 종료 기록으로 구분하기
+### 1. 메모리 구조와 누적이 시스템에 미치는 영향
 
-프로세스 RSS는 운영체제가 보는 실제 메모리 사용량이고, 앱의 Heap 값은 앱 내부 지표입니다. 앱의 보호 종료 메시지와 커널 기록을 함께 보고 어떤 종료였는지 판단했습니다.
+프로그램은 함수 호출에 필요한 정보를 스택에 두고, 실행 중에 필요한 객체를 힙에 할당합니다. 필요가 끝난 메모리를 계속 붙잡고 있으면 다른 프로그램이 쓸 여유가 줄고, 디스크로 데이터를 옮기는 작업이나 강제 종료가 생길 수 있습니다. 앱이 보고한 힙 크기와 실제 물리 메모리에 올라온 양인 **RSS**는 서로 다른 지표입니다.
 
-**평가자에게 보여줄 곳**
+**구현 내용 및 확인 방법**
 
-메모리 한도를 바꾼 두 실험의 수치와 종료 시간을 비교합니다. [메모리 보고서](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/OOM.md?plain=1#L9-L14)
+앱의 메모리 한도를 50MB에서 100MB로 바꾸자 종료까지 약 6초에서 12초로 늘었습니다. 내부 보호 로그와 격리 환경의 `oom_kill=0`을 함께 확인했습니다. 이 결과는 앱의 자체 보호 종료를 뒷받침하며 어떤 객체가 누수됐는지까지 확정하지는 못합니다.
 
-### 2. CPU 문제를 같은 기준으로 비교하기
+**관련 소스코드**
 
-앱이 설정한 작업 상한과 운영체제가 찍은 순간 CPU 사용률은 단위와 측정 기준이 다릅니다. 같은 앱에서 설정을 바꾼 전후의 동작과 수치를 비교했습니다.
+- [메모리 측정 · `observe.py` 5~16줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/observe.py#L5-L16)
+- [한도별 실측값 · `reports/OOM.md` 9~16줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/OOM.md?plain=1#L9-L16)
+- [보호 종료의 근거와 대응 · `reports/OOM.md` 28~34줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/OOM.md?plain=1#L28-L34)
 
-**평가자에게 보여줄 곳**
+### 2. CPU를 한 프로그램이 오래 쓰면 느려지는 이유
 
-CPU 설정 전후 결과와 관찰 시간 동안 실행이 유지됐는지 보여줍니다. [CPU 보고서](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/CPU.md?plain=1#L9-L17)
+운영체제는 실행할 일을 여러 프로그램에 나누어 배정합니다. 한 프로그램이 CPU를 오래 사용하면 다른 작업이 실행될 순서를 기다려 응답이 늦어질 수 있습니다. 앱의 부하 설정값과 운영체제가 관측한 실제 사용률을 구분해야 합니다.
 
-### 3. 교착을 자원 보유와 대기의 연결로 설명하기
+**구현 내용 및 확인 방법**
 
-교착은 서로 필요한 자원을 상대가 쥔 채 계속 기다리는 상황입니다. 스레드가 대기 중이라는 신호 하나에 의존하지 않고 로그의 자원 보유·대기 흐름과 설정 변경 후의 결과를 함께 확인했습니다.
+같은 부하 설정에서도 측정 간격에 따라 짧은 사용량 상승이 가려집니다. 추가 실험에서 1초 표본의 최고값 4%와 0.1초 간격 `top`의 최고값 50%를 비교합니다. 두 수치는 이 실험의 프로세스 기준이며 전체 컴퓨터 사용률로 해석하지 않습니다.
 
-**평가자에게 보여줄 곳**
+**관련 소스코드**
 
-교착 보고서에서 두 흐름을 비교하고 프로세스 관찰 코드의 위치를 보여줍니다. [교착 보고서](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/Deadlock.md?plain=1#L23-L30) · [프로세스 관찰 코드](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/observe.py)
+- [CPU 사용률 계산 · `observe.py` 49~54줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/observe.py#L49-L54)
+- [설정과 측정 간격 비교 · `reports/CPU.md` 9~17줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/CPU.md?plain=1#L9-L17)
+- [부하를 낮춘 결과 · `reports/CPU.md` 37~39줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/CPU.md?plain=1#L37-L39)
+
+### 3. 두 작업이 서로 기다리는 교착상태 진단하기
+
+**교착상태**는 각 작업이 자원을 하나씩 잡은 채 상대방이 가진 자원을 기다려 진행할 수 없는 상태입니다. 첫 스레드는 메모리 A를 가진 채 소켓 B를 기다리고, 두 번째 스레드는 B를 가진 채 A를 기다렸습니다. CPU 사용량이 낮아도 이 상태는 계속될 수 있습니다.
+
+**구현 내용 및 확인 방법**
+
+프로세스가 남아 있는지 확인하고 스레드의 대기 위치와 앱 로그를 대조합니다. `futex_do_wait`만으로 교착을 확정할 수 없어 두 자원의 보유·대기 방향을 함께 확인했습니다. 다중 스레드를 끈 비교 실험에서는 같은 순환 대기가 관찰되지 않았습니다.
+
+**관련 소스코드**
+
+- [스레드 대기 위치 수집 · `observe.py` 12~16줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/observe.py#L12-L16)
+- [스레드 대기 증거 · `reports/Deadlock.md` 9~16줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/Deadlock.md?plain=1#L9-L16)
+- [서로 기다린 자원 · `reports/Deadlock.md` 35~37줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/Deadlock.md?plain=1#L35-L37)
+- [비교 실험 · `reports/Deadlock.md` 47~49줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/Deadlock.md?plain=1#L47-L49)
+
+### 4. 동료가 재현할 수 있는 장애 기록과 GitHub Issue 작성법
+
+GitHub Issue는 동료와 한 문제의 원인과 조치를 함께 추적하는 게시물입니다. 제목에는 증상을 적고 본문에는 누가, 언제, 어디서, 무엇을, 어떻게 겪었는지와 왜 그렇게 판단했는지를 구분해 적습니다. 확인된 로그와 추정 원인을 나누면 동료가 같은 조건으로 검증하기 쉽습니다.
+
+**구현 내용 및 확인 방법**
+
+메모리 사례라면 ‘50MB 설정에서 약 6초 뒤 앱 종료’로 제목을 잡습니다. 본문에는 실행 계정·격리 환경, 시작 후 경과 시간, 재현 설정, 보호 종료 로그, 한도를 바꾼 결과를 붙입니다. 아래 링크는 이슈 작성에 사용할 저장소의 보고서입니다.
+
+**관련 소스코드**
+
+- [세 가지 장애 보고서 · `evidence/alert-and-reports.md` 3~10줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/evidence/alert-and-reports.md?plain=1#L3-L10)
+- [실험 조건과 결과 · `reports/OOM.md` 5~14줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/reports/OOM.md?plain=1#L5-L14)
+- [경고 판정 · `observe.py` 17~27줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/observe.py#L17-L27)
+- [경고와 대응 기준 · `evidence/alert-and-reports.md` 12~22줄](https://github.com/damagez7788-cyber/codyssey-main-mission-4-4/blob/main/evidence/alert-and-reports.md?plain=1#L12-L22)
 
 ## 재현 방법과 명령어 해석
 
